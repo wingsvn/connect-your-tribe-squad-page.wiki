@@ -9,4 +9,5 @@ Ik heb op mijn code feedback ontvangen van Joost en andere studenten. Dit ging o
 
 16 februari: nieuwe ideeën genereren
 
-Ik en Tom hebben onze website aan elkaar gepresenteerd en van hieruit hebben we gebrainstormd naar nieuwe ideeën voor de squadpage. We de leukste ideeën van onze website eruit gehaald en dit gecombineerd. Namelijk de polaroids van mijn website met de kleuren randomisatie van Tom.
+Voor deze opdracht was het de bedoeling dat je met je team bij elkaar ging zitten en nieuwe ideeën genereert voor de squadpage door te kijken wat je teamleden hebben gebouwd. Ik heb mijn website gepresenteerd door te vertellen wat ik heb gebouwd (polaroid foto kaartjes) en en wat voor interacties er aanwezig zijn en wat ik er nog aan wilde veranderen. Vervolgens heeft Tom zijn website gepresenteerd. We hebben vervolgens beide het leukste idee van elkaars website uitgekozen en deze gecombineerd voor het nieuwe ontwerp. Namelijk mijn polaroid foto's met de kleuren randomisatie van Tom.
+
