@@ -52,10 +52,10 @@ Nadat het de layout van het kaartje min of meer was ben ik gaan kijken hoe ik el
       </div>
 ```
 
-# 26 februari - detailpagina
+# 26 februari -  detailpagina
 Ik heb een detailpagina gemaakt voor elke persoon uit squad D. Hiervoor heb ik mijn code gekopieerd uit ```index.ejs``` naar ```person.ejs```. Vervolgens heb ik ``` <% persons.forEach(person => { %> ... <% }) %>``` eruit gehaald zodat niet weer elke persoon wordt opgehaald uit de database.
 
-avatar, fonts,
+avatar, fonts, grid
 
 # 27 februari - data message added,  
 
