@@ -23,3 +23,15 @@ vrijdag 16 feb
 * code review
 * mijn design besproken
 * nieuwe design gemaakt
+
+maandag 26 feb
+* data-post ontwerpen
+* detailpagina gecodeerd
+* inlezen over forms/post/arrays
+
+dinsdag 27 feb 
+* practicum POST-en van data
+* POST-data coderen
+
+
+
