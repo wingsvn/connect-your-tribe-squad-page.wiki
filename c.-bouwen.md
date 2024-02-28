@@ -145,6 +145,8 @@ cardcolor();
 
 # 28 februari - fallback images
 
+ik heb een fallback toegevoegd voor het geval dat de images uit de database niet geladen worden, bijv door afwezigheid van een avatar.
+
 ```
 <!--hieronder haal ik de foto op van elk persoon, indien er geen foto is (error) gebruik dan de volgende foto in plaats van-->
           <img src="<%= person.avatar %>" alt="profiel" onerror="this.onerror=null; this.src='../images/avatar_fallback.jpeg'" alt="placeholder avatar">
