@@ -145,7 +145,7 @@ cardcolor();
 
 # 28 februari - fallback images
 
-ik heb een fallback toegevoegd voor het geval dat de images uit de database niet geladen worden, bijv door afwezigheid van een avatar.
+ik heb een fallback toegevoegd voor het geval dat de images uit de database niet geladen worden, bijv door afwezigheid van een avatar. Ik heb het eerst geprobeerd met ```if ... else```. Dit werkte na meerder pogingen niet, ik heb het toen met de ```onerror``` attribute geprobeerd, dit lukte wel.
 
 ```
 <!--hieronder haal ik de foto op van elk persoon, indien er geen foto is (error) gebruik dan de volgende foto in plaats van-->
