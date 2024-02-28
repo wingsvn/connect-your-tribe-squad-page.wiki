@@ -1,6 +1,7 @@
 week 2 - squad page
 
 maandag 12 feb
+* leertaak doorgenomen
 * ideeën gegenereerd 
 * schetsen besproken met mijn groepje
 
@@ -26,12 +27,20 @@ vrijdag 16 feb
 
 maandag 26 feb
 * data-post ontwerpen
+* checkpoints gedaan
 * detailpagina gecodeerd
 * inlezen over forms/post/arrays
 
 dinsdag 27 feb 
 * practicum POST-en van data
 * POST-data coderen
+* card rotatie met javascript
+* random color generator met javascript
+
+woensdag 28 feb
+*
+
+
 
 
 
