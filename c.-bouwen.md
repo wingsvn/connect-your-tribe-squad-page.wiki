@@ -141,3 +141,11 @@ function cardcolor() {
 // 4. het ophalen van de nieuwe toegewezen kleur
 cardcolor();
 ```
+
+
+# 28 februari - fallback images
+
+```
+<!--hieronder haal ik de foto op van elk persoon, indien er geen foto is (error) gebruik dan de volgende foto in plaats van-->
+          <img src="<%= person.avatar %>" alt="profiel" onerror="this.onerror=null; this.src='../images/avatar_fallback.jpeg'" alt="placeholder avatar">
+```
