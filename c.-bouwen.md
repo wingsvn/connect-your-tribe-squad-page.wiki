@@ -52,10 +52,46 @@ Nadat het de layout van het kaartje min of meer was ben ik gaan kijken hoe ik el
       </div>
 ```
 
-# 26 februari -  detailpagina
-Ik heb een detailpagina gemaakt voor elke persoon uit squad D. Hiervoor heb ik mijn code gekopieerd uit ```index.ejs``` naar ```person.ejs```. Vervolgens heb ik ``` <% persons.forEach(person => { %> ... <% }) %>``` eruit gehaald zodat niet weer elke persoon wordt opgehaald uit de database.
+# 26 februari -  detailpagina, responsive layout met grid, fonts
+Ik heb een detailpagina gemaakt voor elke persoon uit squad D. Hiervoor heb ik mijn code gekopieerd uit ```index.ejs``` naar ```person.ejs```. Vervolgens heb ik ``` <% persons.forEach(person => { %> ... <% }) %>``` eruit gehaald zodat niet weer elke persoon wordt opgehaald uit de database. 
 
-avatar, fonts, grid
+Voor mobiel heb ik een one column layout. Ik heb de website responsive gemaakt door een grid toe te voegen aan bepaalde breakpoints.
+
+```
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem;
+}
+```
+```
+@media screen and (min-width: 30rem) {
+    main {
+        display: grid;
+        grid-template-columns: 1fr 1fr; 
+        margin: 3rem;
+        gap: 4rem;
+    }
+}
+
+@media screen and (min-width: 45rem) {
+    main {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr; 
+    }
+}
+```
+
+Vanuit Google fonts heb ik een aantal fonts uitgekozen die ik wilde gebruiken, de link hiervan heb ik gekopieerd en in de ```<head>``` gezet.
+
+```
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Protest+Revolution&family=Rubik+Glitch+Pop&display=swap" rel="stylesheet">
+```
+
 
 # 27 februari - POST-data, javascript flip card on click, random color generator
 
