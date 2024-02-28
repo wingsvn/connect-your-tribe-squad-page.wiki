@@ -55,7 +55,7 @@ Nadat het de layout van het kaartje min of meer was ben ik gaan kijken hoe ik el
 # 26 februari -  detailpagina, responsive layout met grid, fonts
 Ik heb een detailpagina gemaakt voor elke persoon uit squad D. Hiervoor heb ik mijn code gekopieerd uit ```index.ejs``` naar ```person.ejs```. Vervolgens heb ik ``` <% persons.forEach(person => { %> ... <% }) %>``` eruit gehaald zodat niet weer elke persoon wordt opgehaald uit de database. 
 
-Voor mobiel heb ik een one column layout. Ik heb de website responsive gemaakt door een grid toe te voegen aan bepaalde breakpoints.
+Voor mobiel heb ik een one column layout. Ik heb de website responsive gemaakt door een grid toe te voegen aan bepaalde breakpoints. 
 
 ```
 main {
