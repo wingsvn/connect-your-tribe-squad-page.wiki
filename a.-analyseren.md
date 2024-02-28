@@ -7,6 +7,7 @@ afgesproken standups: vrijdag 16 februari en maandag 26 februari
 
 
 Deze opdracht is done als:
+
 ✅Je hebt een website voor je squad ontworpen en gemaakt met Node en de WHOIS API
 
 Je website is online gepubliceerd
