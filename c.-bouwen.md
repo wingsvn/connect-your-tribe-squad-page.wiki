@@ -247,7 +247,8 @@ if (request.body.actie == 'verstuur') {
 ```
 
 ```
-//
+// HTTP verzoek naar de WHOIS API voor het ophalen van gegevens op basis van de id.
+// HTTP PATCH verzoek wordt uitgevoerd, de opgevraagde gegevens worden verstuurd als JSON
 fetch('https://fdnd.directus.app/items/person/' + request.params.id, {
       method: 'PATCH',
       body: JSON.stringify({
