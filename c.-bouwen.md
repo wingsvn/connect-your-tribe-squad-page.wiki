@@ -95,6 +95,11 @@ Vanuit Google fonts heb ik een aantal fonts uitgekozen die ik wilde gebruiken, d
 
 # 27 februari - POST-data, javascript flip card on click, random color generator
 
+Ik heb een POST-data form geprobeerd te maken mbv de gegevens slides. 
+* step 0: ...
+* een array aangemaakt voor messages in de server (om de berichten tijdelijk te bewaren, bij het herstarten van de server, zullen de geposte comments verdwenen zijn)
+* ...
+
 Ik had de polaroidcard flipfunctie in eerste instantie gecodeerd met css op hover state: ```.person-container:hover .polaroid {
     transform: rotateY(180deg);
 } ```. Deze heb ik vervolgens weggehaald en hiervoor in plaats heb ik de kaart 180deg laten roteren met javascript.
