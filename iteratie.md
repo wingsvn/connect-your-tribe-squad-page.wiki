@@ -35,14 +35,14 @@ _week 3_
 * detailpagina gecodeerd
 * inlezen over forms/post/arrays
 
-**dinsdag 27 feb **
+**dinsdag 27 feb**
 * practicum POST-en van data
 * POST-data (array) coderen
 * documenteren
 * card rotatie met javascript
 * random color generator met javascript
 
-** woensdag 28 feb **
+**woensdag 28 feb**
 * img fallback coderen
 * documenteren
 * POST-data (API) coderen
