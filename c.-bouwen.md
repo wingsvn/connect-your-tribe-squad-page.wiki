@@ -1,8 +1,8 @@
-# 14 februari - polaroid cards statisch
+# 14 februari - polaroid cards statisch + filteren/sorteren in de server
 
 Ik ben begonnen met de polaroid kaartjes bouwen. Dit heb ik gedaan met behulp van een tutorial van w3schools. Het polaroid kaartje bestaat uit een ```div``` met 2 children, namelijk de ```.polaroid-front``` en ```.polaroid-back```. de polaroid div (het hele kaartje) zit ook nog eens in een ```container```, hiermee kan ik namelijk zorgen voor het 3d/flip effect. Vervolgens heb ik het kaartje styling gegeven met css.
 
-De squadrate is gefilterd op squad D only en gesorteerd op alfabetische volgorde van naam, dit heb ik gedaan in de server: ```fetchJson(apiUrl + '/person/?filter={"squad_id":3}&sort=name').then((persons) => {```.   
+De squadpage is gefilterd op squad D only en gesorteerd op alfabetische volgorde van naam, dit heb ik gedaan in de server: ```fetchJson(apiUrl + '/person/?filter={"squad_id":3}&sort=name').then((persons) => {```.   
 
 
 # 15 februari - flipcard on hover + data
