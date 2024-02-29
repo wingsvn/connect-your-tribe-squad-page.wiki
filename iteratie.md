@@ -14,6 +14,7 @@ _week 2_
 * checkpoints gedaan
 * begonnen met coderen 
 * data gerendeerd 
+* documenteren
 
 **donderdag 15 feb**
 * practicum nodejs
@@ -26,20 +27,25 @@ _week 2_
 * nieuwe design gemaakt
 
 _week 3_
+
 **maandag 26 feb**
 * data-post ontwerpen
 * checkpoints gedaan
+* documenteren
 * detailpagina gecodeerd
 * inlezen over forms/post/arrays
 
 **dinsdag 27 feb **
 * practicum POST-en van data
-* POST-data coderen
+* POST-data (array) coderen
+* documenteren
 * card rotatie met javascript
 * random color generator met javascript
 
-**woensdag 28 feb**
-*
+** woensdag 28 feb **
+* img fallback coderen
+* documenteren
+* POST-data (API) coderen
 
 
 
