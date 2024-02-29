@@ -221,16 +221,47 @@ Ik wilde nog een keer kijken naar de POST-data met API m.b.v. van het voorbeeld 
 ```
 
 ```
-// gegevens ophalen van specifieke persoon uit de WHOIS API
+// gegevens ophalen van specifieke persoon uit de WHOIS API op basis van de id.
+
 fetchJson('https://fdnd.directus.app/items/person/' + request.params.id).then((apiResponse) => {
 
-    // Het custom field is een String, dus die moeten we eerst
-    // omzetten (= parsen) naar een Object, zodat we er mee kunnen werken
+    //JSON gegevens worden opgehaald, wanneer er geen berichten gevonden worden dan krijg je een leeg object.
     try {
       apiResponse.data.custom = JSON.parse(apiResponse.data.custom)
-    } catch (e) {
+    } catch (error) {
       apiResponse.data.custom = {}
     }
+```
+```
+// controleren of de actie 'verstuur' in de body zit
+if (request.body.actie == 'verstuur') {
+
+      // controleren of er berichten zijn opgeslagen in het custom veld van de API, wanneer er geen berichten zijn dan wordt een lege array toegewezen.
+      if (!apiResponse.data.custom.messages) {
+        apiResponse.data.custom.messages = []
+      }
+
+      // een bericht toevoegen aan de array in het custom veld in de API  wanneer een bericht wordt toegevoegd.
+      apiResponse.data.custom.messages.push(request.body.message)
+    }
+```
+
+```
+//
+fetch('https://fdnd.directus.app/items/person/' + request.params.id, {
+      method: 'PATCH',
+      body: JSON.stringify({
+        custom: apiResponse.data.custom
+      }),
+      headers: {
+        'Content-type': 'application/json; charset=UTF-8'
+      }
+    }).then((patchResponse) => {
+      // Redirect naar de persoon pagina
+      response.redirect(303, '/person/' + request.params.id)
+    })
+  })
+})
 ```
 
 
