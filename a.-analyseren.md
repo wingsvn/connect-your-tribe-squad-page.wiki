@@ -11,6 +11,7 @@ Ik heb met Tom een kampvuur gehouden en terug gekeken op de samenwerking, hierbi
 
 feedback voor Tom:
 * fijne samenwerking, je staat open voor vragen en legt duidelijk uit wat je hebt gedaan in je code.
+
 feedback voor Eva:
 * fijne samenwerking, voor de volgende keer zou het fijn zijn als je je afwezigheid van te voren meldt.
 
