@@ -1,4 +1,4 @@
-# 12 februari
+# 12 februari project planning
 
 Ik heb de instructies van deze leertaak doorgenomen. Ik heb samen met mijn team een teamcanvas ingevuld met hierin onze verwachtingen wat betreft dit project en de standups. Verder hebben we nog een projectboard aangemaakt met de to do's.
 
@@ -6,6 +6,15 @@ afgesproken standups: vrijdag 16 februari en maandag 26 februari
 
 ![image](https://github.com/wingsvn/connect-your-tribe-squad-page/assets/144009709/d5d72d9e-44d6-46fc-9ae6-cc91d8bda5e7)
 
+# 01 maart - kampvuur sessie
+Ik heb met Tom een kampvuur gehouden en terug gekeken op de samenwerking, hierbij hebben we onze ingevulde teamcanvas erbij gehaald. Ik heb een fijne samenwerking ervaren. Er werd door iedereen goed geluisterd en we hebben aan onze afspraken gehouden en de deadline gehaald: iedereen een individuele squadpage. 
+
+feedback voor Tom:
+* fijne samenwerking, je hebt duidelijk uitgelegd wat je hebt gedaan in je code.
+feedback voor Eva:
+* fijne samenwerking, voor de volgende keer zou het fijn zijn als je je afwezigheid van te voren meldt.
+
+# definition of done
 
 Deze opdracht is done als:
 
