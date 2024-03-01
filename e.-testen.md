@@ -7,6 +7,8 @@ Ik heb op mijn code feedback ontvangen van Joost en andere studenten. Dit ging o
 * ```<pic>``` tag ipv ```<div.images>``` gebruiken
 * ```<span>``` verplaatsen naar css
 
+Ik heb dit overgezet in issues en deze issues verwerkt.
+
 # 16 februari: nieuwe ideeën genereren
 
 Voor deze opdracht was het de bedoeling dat je met je team bij elkaar ging zitten en nieuwe ideeën genereert voor de squadpage door te kijken wat je teamleden hebben gebouwd. Ik heb mijn website gepresenteerd door te vertellen wat ik heb gebouwd (polaroid foto kaartjes) en en wat voor interacties er aanwezig zijn en wat ik er nog aan wilde veranderen. Vervolgens heeft Tom zijn website gepresenteerd. We hebben vervolgens beide het leukste idee van elkaars website uitgekozen en deze gecombineerd voor het nieuwe ontwerp. Namelijk mijn polaroid foto's met de kleuren randomisatie van Tom.
