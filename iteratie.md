@@ -1,3 +1,7 @@
+![IMG_2608 2](https://github.com/wingsvn/connect-your-tribe-squad-page/assets/144009709/ca0e9610-879f-4829-bb55-031be74080ae)
+
+
+
 _week 2_
 
 **maandag 12 feb**
@@ -46,6 +50,8 @@ _week 3_
 * img fallback coderen
 * documenteren
 * POST-data (API) coderen
+
+
 
 
 
