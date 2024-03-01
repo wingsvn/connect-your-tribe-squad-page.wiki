@@ -1,6 +1,5 @@
-![IMG_2608 2](https://github.com/wingsvn/connect-your-tribe-squad-page/assets/144009709/ca0e9610-879f-4829-bb55-031be74080ae)
 
-
+<img width="947" alt="image" src="https://github.com/wingsvn/connect-your-tribe-squad-page/assets/144009709/a93b02ad-e0f9-4d49-93ad-964e32d67286">
 
 _week 2_
 
