@@ -4,6 +4,7 @@ Ik heb de instructies van deze leertaak doorgenomen. Ik heb samen met mijn team 
 
 afgesproken standups: vrijdag 16 februari en maandag 26 februari
 
+![image](https://github.com/wingsvn/connect-your-tribe-squad-page/assets/144009709/d5d72d9e-44d6-46fc-9ae6-cc91d8bda5e7)
 
 
 Deze opdracht is done als:
