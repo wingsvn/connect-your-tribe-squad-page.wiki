@@ -9,11 +9,17 @@ afgesproken standups: vrijdag 16 februari en maandag 26 februari
 # 01 maart - kampvuur sessie
 Ik heb met Tom een kampvuur gehouden en terug gekeken op de samenwerking, hierbij hebben we onze ingevulde teamcanvas erbij gehaald. We hebben een fijne samenwerking ervaren. Er werd door iedereen goed geluisterd en we hebben aan onze afspraken gehouden en de deadline gehaald: iedereen een individuele squadpage. Iedereen stond ook open voor vragen of feedback. Verder was het fijn dat we tot aan het einde allemaal aan een eigen variant van de squadpage konden werken, omdat we hierdoor veel hebben geleerd.
 
-feedback voor Tom:
-* fijne samenwerking, je staat open voor vragen en legt duidelijk uit wat je hebt gedaan in je code.
+feedback van mij voor Tom:
+* Fijne samenwerking, je staat open voor vragen en legt duidelijk uit wat je hebt gedaan in je code zodat het voor een ander goed te volgen is. 
 
-feedback voor Eva:
-* fijne samenwerking, voor de volgende keer zou het fijn zijn als je je afwezigheid van te voren meldt.
+feedback van mij voor Eva:
+* Fijne samenwerking, je hebt toch een mooie website ingeleverd ondanks dat je ziek was.
+* Voor de volgende keer zou het fijn zijn als je je afwezigheid van te voren meldt.
+
+feedback van Tom voor mij:
+
+* Je kan goed de rust bewaren, en goed relativeren wat er in de situatie moet gebeuren.
+* Je bent creatief en laat dit ook zien in je werk.
 
 # definition of done
 
