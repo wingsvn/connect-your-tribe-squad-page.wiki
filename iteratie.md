@@ -56,6 +56,8 @@ _week 3_
 * testen
 * live zetten
 
+**vrijdag 01 maart**
+* kampvuur sessie
 
 
 
