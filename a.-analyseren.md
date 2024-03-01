@@ -7,10 +7,10 @@ afgesproken standups: vrijdag 16 februari en maandag 26 februari
 ![image](https://github.com/wingsvn/connect-your-tribe-squad-page/assets/144009709/d5d72d9e-44d6-46fc-9ae6-cc91d8bda5e7)
 
 # 01 maart - kampvuur sessie
-Ik heb met Tom een kampvuur gehouden en terug gekeken op de samenwerking, hierbij hebben we onze ingevulde teamcanvas erbij gehaald. Ik heb een fijne samenwerking ervaren. Er werd door iedereen goed geluisterd en we hebben aan onze afspraken gehouden en de deadline gehaald: iedereen een individuele squadpage. 
+Ik heb met Tom een kampvuur gehouden en terug gekeken op de samenwerking, hierbij hebben we onze ingevulde teamcanvas erbij gehaald. We hebben een fijne samenwerking ervaren. Er werd door iedereen goed geluisterd en we hebben aan onze afspraken gehouden en de deadline gehaald: iedereen een individuele squadpage. Iedereen stond ook open voor vragen of feedback. Verder was het fijn dat we tot aan het einde allemaal aan een eigen variant van de squadpage konden werken, omdat we hierdoor veel hebben geleerd.
 
 feedback voor Tom:
-* fijne samenwerking, je legt duidelijk uit wat je hebt gedaan in je code.
+* fijne samenwerking, je staat open voor vragen en legt duidelijk uit wat je hebt gedaan in je code.
 feedback voor Eva:
 * fijne samenwerking, voor de volgende keer zou het fijn zijn als je je afwezigheid van te voren meldt.
 
