@@ -51,6 +51,12 @@ _week 3_
 * POST-data (API) coderen
 
 
+**donderdag 29 feb**
+* POST-data (API)
+* testen
+* live zetten
+
+
 
 
 
